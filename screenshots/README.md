@@ -1,9 +1,8 @@
-# Screenshots — TODO
+# Screenshots / key art
 
-Headless capture was blocked in the prep environment, so no screenshots are
-included yet (no fake ones). Before publishing:
+These are cover key art and pitch-deck slides (code-drawn, author-passed Dec 31, 2026), not captured gameplay screenshots. Play the live demo for the real game: https://orbital-orchard.pages.dev
 
-- [ ] Jason: capture 3–5 real screenshots on your phone (title/gameplay,
-      a boss world, Daily or Festival, Creator, public scoreboard)
-- [ ] Save them here as `orbital-orchard-1.png`, `orbital-orchard-2.png`, …
-- [ ] Add the best one to the top of the main README and reuse in the deck
+- cover-key-art.svg — submission cover, 1920x1080
+- deck-slide-1.svg — hook
+- deck-slide-3.svg — visible AI
+- deck-slide-8.svg — architecture
