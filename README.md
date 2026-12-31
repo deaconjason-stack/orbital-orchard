@@ -91,9 +91,7 @@ disclosing:
 - In-game AI (the Gardener and Pip) runs entirely on-device in the browser;
   no external AI API is called during play.
 
-> ⚠️ **Jason — confirm before publishing:** add here any other AI tools you
-> personally used on this game, or delete this note if the list above is
-> complete.
+ElevenLabs was not used in this project.
 
 ## Hackathon
 
